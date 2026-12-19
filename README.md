@@ -17,6 +17,7 @@ tags:
 # Nemotron-Labs Cascade-3-30B-A3B
 
 <p align="center">
+  <a href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/">Blog</a> ·
   <a href="#introduction">Introduction</a> ·
   <a href="#benchmark-results">Benchmark Results</a> ·
   <a href="#quick-start">Quick Start</a>
