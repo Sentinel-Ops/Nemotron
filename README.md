@@ -43,7 +43,7 @@ A dash indicates that a score is unavailable or omitted from their official repo
       <th style="padding: 8px; color: #76B900; text-align: left;">Benchmark</th>
       <th style="padding: 8px; color: #76B900; text-align: center">Qwen3.6 35B-A3B</th>
       <th style="padding: 8px; color: #76B900; text-align: center">Qwen3.8 27B</th>
-      <th style="padding: 8px; color: #76B900; text-align: center">Muse Glimmer-30B</th>
+      <th style="padding: 8px; color: #76B900; text-align: center">Muse Glimmer 1.5 30B</th>
       <th style="padding: 8px; color: #76B900; text-align: center">Inkling2 Mini 26B-A5B (loop)</th>
       <th style="padding: 8px; color: #76B900; text-align: center">Qwen4 35B-A3B</th>
       <th style="padding: 8px; color: #76B900; text-align: center">Nemotron-Labs-Cascade-3-30B-A3B</th>
@@ -55,15 +55,15 @@ A dash indicates that a score is unavailable or omitted from their official repo
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">SWE Verified</td>
-      <td>73.4</td><td>—</td><td>76.0</td><td>79.2</td><td>—</td><td>75.7</td>
+      <td>73.4</td><td>—</td><td>—</td><td>79.2</td><td>—</td><td>75.7</td>
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">SWE Multilingual</td>
-      <td>67.2</td><td>—</td><td>66.9</td><td>73.7</td><td>—</td><td>73.1</td>
+      <td>67.2</td><td>—</td><td>—</td><td>73.7</td><td>—</td><td>73.1</td>
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">SWE Pro V1</td>
-      <td>49.5</td><td>61.7</td><td>51.2</td><td>—</td><td>—</td><td>59.4</td>
+      <td>49.5</td><td>61.7</td><td>—</td><td>—</td><td>—</td><td>59.4</td>
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">SWE Pro V2</td>
@@ -75,11 +75,11 @@ A dash indicates that a score is unavailable or omitted from their official repo
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">DeepSWE v1.1</td>
-      <td>—</td><td>42.2</td><td>—</td><td>48.2</td><td>61.8</td><td>55.4</td>
+      <td>—</td><td>42.2</td><td>74.1</td><td>48.2</td><td>61.8</td><td>55.4</td>
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">Terminal Bench 2.1</td>
-      <td>44.9</td><td>73.0</td><td>51.7</td><td>71.6</td><td>85.7</td><td>85.3</td>
+      <td>44.9</td><td>73.0</td><td>—</td><td>71.6</td><td>85.7</td><td>85.3</td>
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">Terminal Bench 4.0</td>
@@ -87,7 +87,7 @@ A dash indicates that a score is unavailable or omitted from their official repo
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">Terminal Bench 4.1</td>
-      <td>0</td><td>—</td><td>—</td><td>—</td><td>21.2</td><td>18.5</td>
+      <td>0</td><td>—</td><td>34.9</td><td>—</td><td>21.2</td><td>18.5</td>
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">NL2Repo</td>
@@ -113,7 +113,7 @@ A dash indicates that a score is unavailable or omitted from their official repo
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">AIME26</td>
-      <td>92.7</td><td>—</td><td>94.7</td><td>—</td><td>—</td><td>93.8</td>
+      <td>92.7</td><td>—</td><td>—</td><td>—</td><td>—</td><td>93.8</td>
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">LiveCodeBench v6</td>
@@ -121,11 +121,11 @@ A dash indicates that a score is unavailable or omitted from their official repo
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">GPQA-Diamond</td>
-      <td>86.0</td><td>89.2</td><td>83.5</td><td>—</td><td>—</td><td>84.8</td>
+      <td>86.0</td><td>89.2</td><td>—</td><td>—</td><td>—</td><td>84.8</td>
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">HLE (no tool)</td>
-      <td>21.4</td><td>30.0</td><td>22.0</td><td>—</td><td>—</td><td>15.4</td>
+      <td>21.4</td><td>30.0</td><td>—</td><td>—</td><td>—</td><td>15.4</td>
     </tr>
   </tbody>
 </table>
