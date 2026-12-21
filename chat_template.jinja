@@ -1,7 +1,7 @@
 {% macro render_extra_keys(json_dict, handled_keys) %}
     {%- if json_dict is mapping %}
         {%- for json_key in json_dict if json_key not in handled_keys %}
-            {%- if json_dict[json_key] is mapping or (json_dict[json_key] is sequence and json_dict[json_key] is not string) %}
+            {%- if json_dict[json_key] is not string %}
                 {{- '\n<' ~ json_key ~ '>' ~ (json_dict[json_key] | tojson | safe) ~ '</' ~ json_key ~ '>' }}
             {%- else %}
                 {{-'\n<' ~ json_key ~ '>' ~ (json_dict[json_key] | string) ~ '</' ~ json_key ~ '>' }}
@@ -147,10 +147,10 @@
                         {%- set tool_call = tool_call.function %}
                     {%- endif %}
                     {{- '<tool_call>\n<function=' ~ tool_call.name ~ '>\n' -}}
-                        {%- if tool_call.arguments is defined %}
+                        {%- if tool_call.arguments is defined and tool_call.arguments is mapping %}
                             {%- for args_name, args_value in tool_call.arguments|items %}
                                 {{- '<parameter=' ~ args_name ~ '>\n' -}}
-                                    {%- set args_value = args_value | tojson | safe if args_value is mapping or (args_value is sequence and args_value is not string) else args_value | string %}
+                                    {%- set args_value = args_value if args_value is string else args_value | tojson | safe %}
                                 {{- args_value ~ '\n</parameter>\n' -}}
                             {%- endfor %}
                         {%- endif %}
@@ -184,7 +184,7 @@
             {{- '<|im_start|>' ~ ('user' if render_tool_as_user else 'tool') ~ '\n' }}
         {%- endif %}
         {{- '<tool_response>\n' }}
-        {{- message.content }}
+        {{- message.content | default('', true) }}
         {{- '\n</tool_response>\n' }}
         {%- if not loop.last and loop.nextitem.role != "tool" %}
             {{- '<|im_end|>\n' }}
