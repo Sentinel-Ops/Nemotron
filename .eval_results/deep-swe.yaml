@@ -1,0 +1,8 @@
+- dataset:
+    id: datacurve/deep-swe
+    task_id: deep_swe
+  value: 55.4
+  notes: "DeepSWE v1.1."
+  source:
+    url: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+    name: Model Card

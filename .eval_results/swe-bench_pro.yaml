@@ -1,0 +1,16 @@
+- dataset:
+    id: ScaleAI/SWE-bench_Pro
+    task_id: SWE_Bench_Pro
+  value: 95.3
+  notes: "SWE-Bench Pro v2 (Full), mini-swe-agent 2.1.0, temperature 1.0, top_p 0.95."
+  source:
+    url: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+    name: Model Card
+- dataset:
+    id: ScaleAI/SWE-bench_Pro
+    task_id: SWE_Bench_Pro_hard
+  value: 79.2
+  notes: "SWE-Bench Pro v2 (Hard), mini-swe-agent 2.1.0, temperature 1.0, top_p 0.95."
+  source:
+    url: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+    name: Model Card

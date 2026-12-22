@@ -1,0 +1,8 @@
+- dataset:
+    id: cais/hle
+    task_id: hle
+  value: 15.4
+  notes: "No tools."
+  source:
+    url: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+    name: Model Card

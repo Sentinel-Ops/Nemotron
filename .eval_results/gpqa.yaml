@@ -1,0 +1,7 @@
+- dataset:
+    id: Idavidrein/gpqa
+    task_id: diamond
+  value: 84.8
+  source:
+    url: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+    name: Model Card

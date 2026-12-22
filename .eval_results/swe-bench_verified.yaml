@@ -1,0 +1,8 @@
+- dataset:
+    id: SWE-bench/SWE-bench_Verified
+    task_id: swe_bench_%_resolved
+  value: 75.7
+  notes: "mini-swe-agent 2.1.0, temperature 1.0, top_p 0.95."
+  source:
+    url: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+    name: Model Card

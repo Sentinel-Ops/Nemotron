@@ -1,0 +1,8 @@
+- dataset:
+    id: harborframework/terminal-bench-2.1
+    task_id: terminalbench_2_1
+  value: 85.3
+  notes: "mini-swe-agent 2.4.6 / Claude Code 2.1.332 harness (the card does not say which produced this score), temperature 1.0, top_p 0.95."
+  source:
+    url: https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+    name: Model Card
