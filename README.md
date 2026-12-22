@@ -23,7 +23,7 @@ tags:
   <a href="#quick-start">Quick Start</a>
 </p>
 
-<img src="fig/nemotron-cascade-3-results.png" alt="Nemotron-Labs-Cascade-3-30B-A3B compared with Qwen3.6, Qwen3.8, Qwen4, Inkling2 Mini, and Muse Glimmer-30B on eight agentic coding benchmarks and GPQA-Diamond." width="1200" />
+<img src="fig/nemotron-cascade-3-results.png" alt="Nemotron-Labs-Cascade-3-30B-A3B compared with Qwen3.6, Qwen3.8, Qwen4, Inkling2 Mini, and Muse Glimmer-30B on eight agentic coding benchmarks, including FrontierCode-AA 2.0, and GPQA-Diamond." width="1200" />
 
 ## Introduction
 
@@ -76,6 +76,10 @@ A dash indicates that a score is unavailable or omitted from their official repo
     <tr>
       <td style="text-align: left; padding: 4px 8px;">DeepSWE v1.1</td>
       <td>—</td><td>42.2</td><td>—</td><td>48.2</td><td>61.8</td><td>55.4</td>
+    </tr>
+    <tr>
+      <td style="text-align: left; padding: 4px 8px;">FrontierCode-AA 2.0</td>
+      <td>—</td><td>14.9</td><td>—</td><td>15.1</td><td>16.1</td><td>15.7</td>
     </tr>
     <tr>
       <td style="text-align: left; padding: 4px 8px;">Terminal Bench 2.1</td>
